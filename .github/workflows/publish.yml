@@ -100,11 +100,11 @@ jobs:
           VERSION=${TAG#v}
           SUITE=stable
           [[ $VERSION == *-* ]] && SUITE=testing
-          # Two releases back on stable, so a bad one can be undone with
-          # apt install tak3-node=<previous>; one on testing. Each release is
-          # about 260 MB, and Pages stops at 1 GB.
-          KEEP=2
-          [ "$SUITE" = testing ] && KEEP=1
+          # Only the newest release on each suite: one stable, one release
+          # candidate. Each release is about 250 MB, and a Pages deploy near
+          # 700 MB timed out. apt no longer offers the previous release, so
+          # undoing a bad one means publishing a fixed one.
+          KEEP=1
           sudo apt-get update -qq && sudo apt-get install -y -qq dpkg-dev apt-utils >/dev/null
 
           GNUPGHOME=$(mktemp -d)
