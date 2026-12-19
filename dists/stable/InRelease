@@ -1,0 +1,42 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 18 Dec 2026 14:38:11 +0000
+Description: tak3 console and node (stable)
+Label: tak3
+Origin: tak3
+Suite: stable
+MD5Sum:
+ cbfdf06278b2a778ec79d50d0977c875             2400 Release
+ 9c03e08ef75c0379986e47efc7eefb3e             1466 main/binary-amd64/Packages
+ d9c78e1eb404654b2223d6207d19ffa3              726 main/binary-amd64/Packages.gz
+ bdbe482d128d0c0f99d97d0070216f73             1466 main/binary-arm64/Packages
+ 76404cd38bda9e9e32bb3ed9beeafeb2              724 main/binary-arm64/Packages.gz
+SHA1:
+ 2172216754d970cea8c153bafaf1ddeb0323f2ef             2400 Release
+ de99ec25a03be271765a771dba55480f055f1962             1466 main/binary-amd64/Packages
+ af1a75e5473da28a59c891f9b8fa36b9b6c8eeda              726 main/binary-amd64/Packages.gz
+ eb15849d0beb74683c7f85e449dadbd9c879508e             1466 main/binary-arm64/Packages
+ 1475f17d8a3f9ae49af063706a379c6f657bbabf              724 main/binary-arm64/Packages.gz
+SHA256:
+ a72d7a2005ab543a024833c1329a1ffd090254a8d67eb53a1266d09622f4edca             2400 Release
+ 6b83f857090e6879f12dc611e385d4788c456747f8deaafb69a7ee2e041db56e             1466 main/binary-amd64/Packages
+ 0b291d23b9b57832158d4d97d9df6be127f88dc8f940f8574751ff3510c10f6e              726 main/binary-amd64/Packages.gz
+ e37e310aedc6e631877a88cd7589848edc8bed7864384a32f4f68d09af4c0cc4             1466 main/binary-arm64/Packages
+ b5689fbac0b088716f3fd15b9054789f27e54b264c47ec65736dbe1776360cf9              724 main/binary-arm64/Packages.gz
+SHA512:
+ 23618609598254fbe4b8b0ecf87d5a9cc2a331c32ea35370c336c4ec7aa29bff96ebb94c0a05eee544bf5db4eb64bd6d3b420aed56acaa6e9573305f3bc9f23c             2400 Release
+ e07c38a0992f0b19a16901e657faf0caf2b87572b302d4dfaca503f674725d6403c14983eb6ebffb8d94fe940741c512d1a27631f15b5e4f90093a7ceb499d5a             1466 main/binary-amd64/Packages
+ 982b6ffd10439713ce1ae6d9fac1f4235750f47978949ea4ebe65fa527c2110e6ead917b4a0486d94636729af5405382fc2cce63413598d2c26568891d7ceb77              726 main/binary-amd64/Packages.gz
+ 59d278732913e574511a857bf03a672f0db0e81141b879643bc9e277d6d3bb7130bfbeaf6e6547bc0145d9c51fa2f489715ac9dec78815bafbf0fc74f4f015b6             1466 main/binary-arm64/Packages
+ 3bc79f3ccb81ae2bae0e67f8622fddbed17a45cd1046e2f8e8d21507f5dfb4bb26b0616e1c3a4823b824ff85f9c634e4371401d4c1314b71f9bc7e59f0634127              724 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSVzsfpMAmPHNSc8VVwNnPjEkdGJAUCayVFUwAKCRBwNnPjEkdG
+JOSsAQCwGMWsg7ksUN5Q3OqUP4D6/n04Uk/d73pSzq710aPX5QEAuR34aXii5cgd
+QXezbSbwTEVu0iIeqj+npEWs1krDyws=
+=VFpE
+-----END PGP SIGNATURE-----
