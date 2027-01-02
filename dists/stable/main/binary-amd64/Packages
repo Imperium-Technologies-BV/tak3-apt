@@ -1,0 +1,39 @@
+Package: tak3-console
+Version: 1.0.5
+Architecture: amd64
+Maintainer: tak3 packaging <packages@tak3.invalid>
+Installed-Size: 191745
+Depends: adduser, ca-certificates, curl, iproute2, jq, openssl
+Recommends: uuid-runtime
+Suggests: tailscale
+Filename: pool/stable/main/tak3-console_1.0.5_amd64.deb
+Size: 56601748
+MD5sum: 8679885c88598f2cb24b483c7e6c3434
+SHA1: b2d9ab385a32862b5e3183903fbff0d1ce617d6e
+SHA256: 862c136fa12e24968d345382d2cddae0ea2004d26f862bb256e7576d0de9f254
+Section: net
+Priority: optional
+Homepage: https://tak3.io
+Description: tak3 console: one page that watches and runs a fleet of tak3 nodes.
+ It carries its own Java runtime. After installing: sudo tak3-console-setup
+
+Package: tak3-node
+Version: 1.0.5
+Architecture: amd64
+Maintainer: tak3 packaging <packages@tak3.invalid>
+Installed-Size: 186617
+Depends: acl, adduser, ca-certificates, curl, iproute2, jq, openssl, unzip
+Recommends: uuid-runtime, sudo
+Suggests: docker.io
+Filename: pool/stable/main/tak3-node_1.0.5_amd64.deb
+Size: 52058290
+MD5sum: 3785ea9706f3c814ba64c3cdbb7e3d55
+SHA1: d180f361171c5fa18370b5dadccd4aa997d73401
+SHA256: 894ab24964eb6ccead4cb09e1dc9581a2bf8721cd4220f966e7746c1844beab0
+Section: net
+Priority: optional
+Homepage: https://tak3.io
+Description: tak3 node: runs beside MediaMTX or Nimble Streamer on a streaming server
+ and gives the tak3 console its status, recordings, transcoders and settings.
+ It carries its own Java runtime. After installing: sudo tak3-node-setup
+
